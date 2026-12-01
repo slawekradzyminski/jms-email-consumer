@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Migrated to Rust.** Since 1 December 2026 [Awesome LocalStack](https://github.com/slawekradzyminski/awesome-localstack) runs the Rust port [jms-email-consumer-rs](https://github.com/slawekradzyminski/jms-email-consumer-rs) (image `slawekradzyminski/consumer-rs`) instead of this service. This Java repository is no longer developed; 3.6.0 is its last release.
+
 ## Requirements
 
 - Java 25 (Temurin or compatible)
