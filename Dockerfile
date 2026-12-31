@@ -17,7 +17,7 @@ RUN --mount=type=cache,target=/root/.m2 \
     && cp target/consumer target/*.so /workspace/dist/
 
 # Distroless glibc base: the executable is linked with --static-nolibc, so it only needs libc.
-FROM gcr.io/distroless/base-debian13:nonroot@sha256:9039a88709bcc2bacf5a2faac331d65dd6840f763f225ad9594cc0c67bcd0fba
+FROM gcr.io/distroless/base-debian13:nonroot@sha256:90ec1ffea069bc956aefca8e868eaf22db7126950e25fc63913c07a5c518ec75
 WORKDIR /app
 # The executable plus the JDK shared libraries native-image emits next to it (for example libmanagement_ext.so,
 # loaded lazily by OperatingSystemMXBean-backed metrics); they are looked up in the executable's directory.
